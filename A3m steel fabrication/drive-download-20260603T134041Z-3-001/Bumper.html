@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>A3M Steel - Product Catalog</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+  /* Navbar */
+.nav-link{
+    color:black !important;
+}
+
+.nav-link:hover{
+    color: darkred !important;
+}
+
+body{
+    background-color:#f5f5f5;
+}
+
+.navbar{
+    background-color:#FFD700;
+}
+
+.navbar-brand{
+    color:#FFD700 !important;
+    font-weight:bold;
+    font-size:28px;
+}
+
+.nav-link{
+    color:rgb(0, 0, 0) !important;
+}
+
+.nav-link:hover{
+    color:#ff2600 !important;
+}
+
+.nav-link.active{
+    color:#ff2600 !important;
+    font-weight:bold;
+    border-bottom:2px solid #ff2600;
+}
+
+/* Header */
+.catalog-header{
+    background:linear-gradient(to right,#FFD700,black);
+    color:white;
+    padding:50px;
+    text-align:center;
+}
+
+/* Search Area */
+
+.search-box{
+    background:white;
+    padding:20px;
+    margin-top:-20px;
+    border-radius:15px;
+    box-shadow:0px 0px 15px rgba(0,0,0,.2);
+}
+
+/* Product Card */
+
+.card{
+    transition:.4s;
+    border:none;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.card-title{
+    font-weight:bold;
+}
+
+.price{
+    color:#FFD700;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.btn-custom{
+    background:#FFD700;
+    color:black;
+    font-weight:bold;
+}
+
+.btn-custom:hover{
+    background:black;
+    color:white;
+}
+
+footer{
+    background:black;
+    color:white;
+    padding:15px;
+    text-align:center;
+    margin-top:40px;
+}
+
+/* About Us */
+
+.about-section{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0px 0px 15px rgba(0,0,0,.15);
+    margin-top:50px;
+    margin-bottom:50px;
+}
+
+.about-title{
+    color:#FFD700;
+    font-weight:bold;
+}
+
+.about-text{
+    color:#555;
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* Footer */
+
+.footer{
+    background:black;
+    color:white;
+    padding:40px 0 20px;
+    margin-top:50px;
+}
+
+.footer h5{
+    color:#FFD700;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.footer p,
+.footer a{
+    color:#ddd;
+    text-decoration:none;
+}
+
+.footer a:hover{
+    color:#FFD700;
+}
+
+.footer-bottom{
+    border-top:1px solid gray;
+    margin-top:20px;
+    padding-top:15px;
+    text-align:center;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+<img src= "images/Logo.png" alt="Logo" width="70px" height="70px"></a>
+
+<button class="navbar-toggler bg-light"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="Home.html">Home</a></li>
+
+<li class="nav-item">
+<a class="nav-link active" href="Product Catalog.html">Product Catalog</a></li>
+
+<li class="nav-item">
+<a class="nav-link" href="Add Product.html">Add Product</a></li>
+
+<li class="nav-item">
+<a class="nav-link" href="Edit Product.html">Edit Product</a></li>
+
+<li class="nav-item">
+<a class="nav-link" href="Delete Product.html">Delete Product</a></li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- Header -->
+
+<section class="catalog-header">
+
+<h1>Vehicle Parts Catalog</h1>
+
+<p>Find quality parts and accessories for your vehicle</p>
+
+</section>
+
+
+<div class="container">
+
+<!-- Search and Filter -->
+
+<div class="search-box">
+<div class="row">
+<div class="col-md-8">
+
+<input type="text"
+class="form-control"
+placeholder="Search products...">
+
+</div>
+
+<div class="col-md-4">
+<select class="form-select" onchange="location=this.value">
+
+<option value="Product Catalog.html">All Product</option>
+<option value="bumper.html">Bumper</option>
+<option value="muffler.html">Muffler</option>
+<option value="ladder.html">Ladder</option>
+<option value="Lift up kit.html">Lift Up Kit</option>
+
+</select>
+</div>
+</div>
+</div>
+
+
+<!-- Card 1 -->
+
+<div class="row mt-5 g-4">
+
+<!-- Product 1 -->
+
+<div class="col-lg-3 col-md-6">
+<div class="card">
+
+<img src="images/Untitled design 3.png" class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">Steel Bumper</h5>
+
+<p>Protects the vehicle from impact</p>
+
+<p class="price">₱3,999</p>
+
+<button class="btn btn-custom w-100" onclick="window.location.href='Checkoutpage.html'">Buy now</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- Product 2 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card">
+
+<img src="images/2.png" class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">Stainless Bumper</h5>
+
+<p>Protects the vehicle from impact</p>
+
+<p class="price">₱2,499</p>
+
+<button class="btn btn-custom w-100" onclick="window.location.href='Checkoutpage.html'">Buy Now</button>
+
+</div>
+</div>
+</div>
+
+
+<!-- Product 3 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card">
+
+<img src="images/3.png" class="card-img-top">
+<div class="card-body">
+
+<h5 class="card-title">Stainless Rear Bumper</h5>
+
+<p>Protects the vehicle from impact</p>
+
+<p class="price">₱699</p>
+
+<button class="btn btn-custom w-100" onclick="window.location.href='Checkoutpage.html'">Buy Now</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+<div class="container">
+<div class="row">
+
+<!-- Logo / About -->
+
+<div class="col-md-4">
+
+<h5>A3M Steel Products</h5>
+
+<p>
+Your trusted automotive shop for high-quality
+vehicle accessories, bumpers, mufflers, lift kits,
+and other car & van parts.
+</p>
+
+</div>
+
+<!-- Quick Links -->
+
+<div class="col-md-4">
+
+<h5>Quick Links</h5>
+
+<p><a href="Home.html">Home</a></p>
+
+<p><a href="Product Catalog.html">Products</a></p>
+
+<p><a href="Add Product.html">Add Product</a></p>
+
+<p><a href="Edit Product.html">Edit Product</a></p>
+
+</div>
+
+<!-- Contact -->
+
+<div class="col-md-4">
+
+<h5>Contact Us</h5>
+
+<p>Carmen, Davao del Norte, Philippines</p>
+
+<p>+63 912 345 6789</p>
+
+<p>a3msteel@email.com</p>
+
+</div>
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 AutoHub | All Rights Reserved</p>
+
+</div>
+</div>
+</footer>
+
+</body>
+</html>
